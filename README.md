@@ -24,7 +24,7 @@
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/revlimit-apparel.git
+    git clone https://github.com/Asjadfaroq/revlimit-apparel.git
     cd revlimit-apparel
     ```
 
